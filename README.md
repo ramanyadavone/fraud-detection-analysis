@@ -49,7 +49,7 @@ Best model (Gradient Boosting) on the test set: caught **1,228 of 1,538 fraud ca
 ## Run it yourself
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/ramanyadavone/fraud-detection-analysis.git
 cd fraud-detection-analysis
 pip install -r requirements.txt
 
