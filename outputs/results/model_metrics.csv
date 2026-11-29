@@ -1,0 +1,4 @@
+model,roc_auc,pr_auc,threshold,precision,recall,f1,accuracy,tp,fp,fn,tn,fit_seconds
+Logistic Regression,0.9684,0.2521,0.9403,0.373,0.5748,0.4524,0.9917,884,1486,654,256311,1.7
+Random Forest,0.9955,0.8696,0.8315,0.8801,0.7776,0.8257,0.9981,1196,163,342,257634,31.7
+Gradient Boosting,0.9986,0.9236,0.9785,0.9367,0.7984,0.8621,0.9985,1228,83,310,257714,17.9

@@ -1,0 +1,71 @@
+{
+  "rows": 1296675,
+  "date_range": [
+    "2019-01-01 00:00:18",
+    "2020-06-21 12:13:37"
+  ],
+  "fraud_count": 7506,
+  "fraud_rate_pct": 0.579,
+  "missing_values": 0,
+  "tests": {
+    "amt": {
+      "median_fraud": 396.5,
+      "median_legit": 47.28,
+      "mannwhitney_p": 0.0,
+      "prob_fraud_value_higher": 0.835
+    },
+    "distance_km": {
+      "median_fraud": 77.93,
+      "median_legit": 78.23,
+      "mannwhitney_p": 0.8211081029323972,
+      "prob_fraud_value_higher": 0.501
+    },
+    "age": {
+      "median_fraud": 47.8,
+      "median_legit": 43.96,
+      "mannwhitney_p": 1.8122103650023088e-37,
+      "prob_fraud_value_higher": 0.543
+    },
+    "category_vs_fraud": {
+      "chi2": 6486.0,
+      "p": 0.0,
+      "dof": 13,
+      "cramers_v": 0.071
+    },
+    "hour_vs_fraud": {
+      "chi2": 18243.6,
+      "p": 0.0,
+      "dof": 23,
+      "cramers_v": 0.119
+    },
+    "gender_vs_fraud": {
+      "chi2": 75.5,
+      "p": 3.627211385830374e-18,
+      "dof": 1,
+      "cramers_v": 0.008
+    }
+  },
+  "fraud_rate_by_category_pct": {
+    "shopping_net": 1.76,
+    "misc_net": 1.45,
+    "grocery_pos": 1.41,
+    "shopping_pos": 0.72,
+    "gas_transport": 0.47,
+    "misc_pos": 0.31,
+    "grocery_net": 0.29,
+    "travel": 0.29,
+    "entertainment": 0.25,
+    "personal_care": 0.24,
+    "kids_pets": 0.21,
+    "food_dining": 0.17,
+    "home": 0.16,
+    "health_fitness": 0.15
+  },
+  "top_fraud_hours": {
+    "22": 2.88,
+    "23": 2.84,
+    "1": 1.53,
+    "0": 1.49,
+    "2": 1.47
+  }
+}

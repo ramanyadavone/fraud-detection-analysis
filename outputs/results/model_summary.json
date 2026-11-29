@@ -1,0 +1,39 @@
+{
+  "split": {
+    "train": {
+      "rows": 778005,
+      "fraud": 4585,
+      "fraud_rate_pct": 0.589,
+      "from": "2019-01-01",
+      "to": "2019-11-29"
+    },
+    "validation": {
+      "rows": 259335,
+      "fraud": 1383,
+      "fraud_rate_pct": 0.533,
+      "from": "2019-11-29",
+      "to": "2020-03-06"
+    },
+    "test": {
+      "rows": 259335,
+      "fraud": 1538,
+      "fraud_rate_pct": 0.593,
+      "from": "2020-03-06",
+      "to": "2020-06-21"
+    }
+  },
+  "best_model_by_pr_auc": "Gradient Boosting",
+  "baseline_always_legit_accuracy": 0.9941,
+  "top_features": {
+    "amt": 0.9367,
+    "category_grocery_pos": 0.2493,
+    "age": 0.175,
+    "category_gas_transport": 0.1666,
+    "hour": 0.1659,
+    "is_night": 0.0926,
+    "category_travel": 0.027,
+    "category_food_dining": 0.0257,
+    "log_city_pop": 0.0252,
+    "gender_F": 0.0244
+  }
+}
