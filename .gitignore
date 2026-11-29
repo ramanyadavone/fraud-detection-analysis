@@ -1,0 +1,6 @@
+data/fraudTrain.csv
+data/fraudTest.csv
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
